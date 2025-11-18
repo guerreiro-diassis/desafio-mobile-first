@@ -1,0 +1,38 @@
+@media(min-width: 768px) {
+    .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px;
+    }
+
+    .container .logo {
+        margin: 0;
+        width: 10vw;
+    }
+
+    .container .logo h1 {
+        font-size: 20px;
+        gap: 6px;
+    }
+
+    .container .logo img {
+    max-width: 30%; 
+    }
+
+    .container .pages {
+        flex-direction: row;
+        gap: 30px;
+    }
+
+    .container .pages a {
+        font-size: 18px;
+        padding: 11px 7px;
+    }
+
+    .container .pages .register {
+        padding: 10px 21px;
+        font-size: 15px;
+    }
+
+}

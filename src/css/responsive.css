@@ -1,0 +1,57 @@
+body {
+    font-family: 'Public Sans', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .logo {
+    display: flex;
+    justify-content: center;
+    margin: 47px 0px 100px 8px;
+}
+
+.container .logo h1 {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.container .logo img {
+    max-width: 15%;
+}
+
+.container .pages {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.container .pages li a {
+    transition: 0.3s ease-in-out;
+}
+
+.container .pages a {
+    font-size: 40px;
+    font-weight: 400;
+    padding: 17px 38px;
+}
+
+.container .pages a:hover {
+    background-color: var(--cor-destaque);
+    color: #fff;
+}
+
+.container .pages .register {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 300;
+    color: #fff;
+    background-color: var(--cor-destaque);
+    border-radius: 8px;
+}
